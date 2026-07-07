@@ -18,6 +18,12 @@
 - `js` 通用代码片段
 - `wxss` 通用代码片段 -->
 
+#### `1.1.9` 2026-07-07
+
+- 支持 TDesign `🌈 1.15.0` `2026-05-21` ~ `🌈 1.15.2` `2026-06-24` 版本
+- 新增 Typography 排版组件片段与补全：`t-paragraph`、`t-text`、`t-title`
+- 补充 Form、Navbar、TabBarItem、Cascader、ChatMarkdown、Upload 等组件新增属性补全
+
 #### `1.1.8` 2026-05-19
 
 - 支持 TDesign `🌈 1.13.1` `2026-03-26` ~ `🌈 1.14.0` `2026-04-24`版本

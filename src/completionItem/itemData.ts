@@ -2,7 +2,7 @@
  * @Author: Wong septwong@foxmail.com
  * @Date: 2024-12-05 11:32:19
  * @LastEditors: Wong septwong@foxmail.com
- * @LastEditTime: 2026-05-19 19:13:35
+ * @LastEditTime: 2026-07-07 17:24:15
  * @FilePath: /tdesign-miniprogram-snippets/src/completionItem/itemData.ts
  * @Description:
  */
@@ -127,6 +127,14 @@ export const CompletionData: CompletionObject = {
         required: "N",
       },
       {
+        name: "typography",
+        type: "Object",
+        default: "-",
+        description:
+          "排版组件全局配置。TS 类型：`TypographyConfig` `interface TypographyConfig { expandText?: string; collapseText?: string; copiedText?: string }`",
+        required: "N",
+      },
+      {
         name: "upload",
         type: "Object",
         default: "-",
@@ -199,6 +207,28 @@ export const CompletionData: CompletionObject = {
         type: "String",
         default: "-",
         description: "语言配置，组件标题“选择地址”描述文本",
+        required: "N",
+      },
+      // TypographyConfig
+      {
+        name: "expand-text",
+        type: "String",
+        default: "-",
+        description: "语言配置，省略文本展开按钮描述文本",
+        required: "N",
+      },
+      {
+        name: "collapse-text",
+        type: "String",
+        default: "-",
+        description: "语言配置，省略文本收起按钮描述文本",
+        required: "N",
+      },
+      {
+        name: "copied-text",
+        type: "String",
+        default: "-",
+        description: "语言配置，复制成功提示描述文本",
         required: "N",
       },
       // ChatActionbarConfig
@@ -900,6 +930,14 @@ export const CompletionData: CompletionObject = {
         default: "{ gfm: true, pedantic: false, breaks: true }",
         description:
           "Markdown 解析器基础配置。TS 类型：`TdChatContentMDOptions ` `interface TdChatContentMDOptions {gfm?: boolean; pedantic?: boolean; smartLists?: boolean; breaks?: boolean}`。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/pro-components/chat/chat-markdown/type.ts)",
+        required: "N",
+      },
+      {
+        name: "streaming",
+        type: "Object",
+        default: "-",
+        description:
+          "流式输出配置，控制尾部光标的显示与隐藏。尾部光标配置，`true` 使用默认光标 ▋，传对象可自定义光标字符。TS 类型：`TdChatMarkdownStreamingOptions` `interface TdChatMarkdownStreamingOptions { hasNextChunk?: boolean; tail?: boolean | { content?: string } }`。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/pro-components/chat/chat-markdown/type.ts)",
         required: "N",
       },
     ],
@@ -1629,6 +1667,183 @@ export const CompletionData: CompletionObject = {
       },
     ],
   },
+  "t-paragraph": {
+    attrs: [
+      {
+        name: "style",
+        type: "Object",
+        default: "-",
+        description: "样式",
+        required: "N",
+      },
+      {
+        name: "custom-style",
+        type: "Object",
+        default: "-",
+        description: "样式，一般用于开启虚拟化组件节点场景",
+        required: "N",
+      },
+      {
+        name: "content",
+        type: "String",
+        default: "-",
+        description: "段落内容",
+        required: "N",
+      },
+      {
+        name: "ellipsis",
+        type: "Boolean / Object",
+        default: "false",
+        description:
+          "是否省略展示，可通过配置参数自定义省略操作的具体功能和样式。TS 类型：`boolean | TypographyEllipsis`。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/paragraph/type.ts)",
+        required: "N",
+      },
+    ],
+  },
+  "t-text": {
+    attrs: [
+      {
+        name: "style",
+        type: "Object",
+        default: "-",
+        description: "样式",
+        required: "N",
+      },
+      {
+        name: "custom-style",
+        type: "Object",
+        default: "-",
+        description: "样式，一般用于开启虚拟化组件节点场景",
+        required: "N",
+      },
+      {
+        name: "code",
+        type: "Boolean",
+        default: "false",
+        description: "是否添加代码样式",
+        required: "N",
+      },
+      {
+        name: "content",
+        type: "String",
+        default: "-",
+        description: "文本内容",
+        required: "N",
+      },
+      {
+        name: "copyable",
+        type: "Boolean / Object",
+        default: "false",
+        description:
+          "是否可复制，值为 `null` 时表示使用 copyable 插槽自定义复制图标。TS 类型：`boolean | TypographyCopyable | null` `interface TypographyCopyable { text?: string }`。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/text/type.ts)",
+        required: "N",
+      },
+      {
+        name: "delete",
+        type: "Boolean",
+        default: "false",
+        description: "是否添加删除线样式",
+        required: "N",
+      },
+      {
+        name: "disabled",
+        type: "Boolean",
+        default: "false",
+        description: "是否添加不可用样式",
+        required: "N",
+      },
+      {
+        name: "ellipsis",
+        type: "Boolean / Object",
+        default: "false",
+        description:
+          "是否省略展示，可通过配置参数自定义省略操作的具体功能和样式。TS 类型：`boolean | TypographyEllipsis` `interface TypographyEllipsis { collapsible?: boolean; expandable?: boolean; row?: number }`。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/text/type.ts)",
+        required: "N",
+      },
+      {
+        name: "italic",
+        type: "Boolean",
+        default: "false",
+        description: "文本是否为斜体",
+        required: "N",
+      },
+      {
+        name: "keyboard",
+        type: "Boolean",
+        default: "false",
+        description: "是否添加键盘样式",
+        required: "N",
+      },
+      {
+        name: "mark",
+        type: "String / Boolean",
+        default: "false",
+        description: "是否添加标记样式，默认为黄色，可通过配置颜色修改标记样式，如 #0052D9",
+        required: "N",
+      },
+      {
+        name: "strong",
+        type: "Boolean",
+        default: "false",
+        description: "文本是否加粗",
+        required: "N",
+      },
+      {
+        name: "theme",
+        type: "String",
+        default: "-",
+        description: "主题。可选项：primary/secondary/success/warning/error",
+        required: "N",
+      },
+      {
+        name: "underline",
+        type: "Boolean",
+        default: "false",
+        description: "是否添加下划线样式",
+        required: "N",
+      },
+    ],
+  },
+  "t-title": {
+    attrs: [
+      {
+        name: "style",
+        type: "Object",
+        default: "-",
+        description: "样式",
+        required: "N",
+      },
+      {
+        name: "custom-style",
+        type: "Object",
+        default: "-",
+        description: "样式，一般用于开启虚拟化组件节点场景",
+        required: "N",
+      },
+      {
+        name: "content",
+        type: "String",
+        default: "-",
+        description: "段落内容",
+        required: "N",
+      },
+      {
+        name: "ellipsis",
+        type: "Boolean / Object",
+        default: "false",
+        description:
+          "是否省略展示，可通过配置参数自定义省略操作的具体功能和样式。TS 类型：`boolean | TypographyEllipsis`。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/title/type.ts)",
+        required: "N",
+      },
+      {
+        name: "level",
+        type: "String",
+        default: "h1",
+        description: "标题等级。可选项：h1/h2/h3/h4/h5/h6",
+        required: "N",
+      },
+    ],
+  },
   // 导航
   "t-back-top": {
     attrs: [
@@ -1913,6 +2128,13 @@ export const CompletionData: CompletionObject = {
         type: "Boolean",
         default: "true",
         description: "是否固定在顶部",
+        required: "N",
+      },
+      {
+        name: "is-hidden-in-special-scene",
+        type: "Boolean",
+        default: "false",
+        description: "`1.15.2`。【实验】是否销毁导航栏，仅场景值为 1433、1434、1177、1175 时有效",
         required: "N",
       },
       {
@@ -2309,11 +2531,25 @@ export const CompletionData: CompletionObject = {
         required: "N",
       },
       {
+        name: "link-type",
+        type: "String",
+        default: "redirectTo",
+        description: "页面跳转类型。可选项：redirectTo/switchTab/reLaunch/navigateTo",
+        required: "N",
+      },
+      {
         name: "sub-tab-bar",
         type: "Array",
         default: "-",
         description:
           "二级菜单。TS 类型：`SubTabBarItem[] ` `interface SubTabBarItem { value: string; label: string }`。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/tab-bar-item/type.ts)",
+        required: "N",
+      },
+      {
+        name: "url",
+        type: "String",
+        default: "''",
+        description: "点击后跳转的页面路径，需要以 `/` 开头",
         required: "N",
       },
       {
@@ -2675,6 +2911,28 @@ export const CompletionData: CompletionObject = {
         default: "true",
         description:
           "关闭按钮。[通用类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/common/common.ts)",
+        required: "N",
+      },
+      {
+        name: "filter",
+        type: "Function",
+        default: "-",
+        description:
+          "自定义过滤函数。返回 true 表示匹配，未设置时使用内置匹配规则：对路径中所有 label 拼接后做大小写不敏感的 includes 匹配。TS 类型：`CascaderFilterFunction` `type CascaderFilterFunction = (keyword: string, option: CascaderOption, path: CascaderOption[]) => boolean`",
+        required: "N",
+      },
+      {
+        name: "filter-placeholder",
+        type: "String",
+        default: "''",
+        description: "搜索框占位符描述文本",
+        required: "N",
+      },
+      {
+        name: "filterable",
+        type: "Boolean",
+        default: "false",
+        description: "是否可搜索，开启后顶部会展示一个搜索框",
         required: "N",
       },
       {
@@ -3267,6 +3525,13 @@ export const CompletionData: CompletionObject = {
         type: "Boolean",
         default: "false",
         description: "是否在表单标签字段右侧显示冒号",
+        required: "N",
+      },
+      {
+        name: "content-align",
+        type: "String",
+        default: "left",
+        description: "表单内容对齐方式：左对齐、右对齐。可选项：left/right",
         required: "N",
       },
       {
@@ -5247,6 +5512,13 @@ export const CompletionData: CompletionObject = {
         type: "String",
         default: "media",
         description: "来源。可选项：media/messageFile",
+        required: "N",
+      },
+      {
+        name: "theme",
+        type: "String",
+        default: "grid",
+        description: "组件风格，提供宫格和列表两种布局风格。可选项：grid/list",
         required: "N",
       },
       {

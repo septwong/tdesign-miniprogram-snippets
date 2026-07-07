@@ -116,6 +116,34 @@ export const CompletionClassData: CompletionClassObject = {
       },
     ],
   },
+  "t-paragraph": {
+    attrs: [
+      {
+        className: "t-class",
+        description: "根节点样式类",
+      },
+    ],
+  },
+  "t-text": {
+    attrs: [
+      {
+        className: "t-class",
+        description: "根节点样式类",
+      },
+      {
+        className: "t-class-copy",
+        description: "复制按钮样式类",
+      },
+    ],
+  },
+  "t-title": {
+    attrs: [
+      {
+        className: "t-class",
+        description: "根节点样式类",
+      },
+    ],
+  },
   // 导航
   "t-side-bar": {
     attrs: [],

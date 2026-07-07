@@ -29,6 +29,30 @@ export const CompletionSlotData: CompletionSlotObject = {
   "t-icon": {
     attrs: [],
   },
+  "t-paragraph": {
+    attrs: [
+      {
+        name: "content",
+        description: "自定义 `content` 显示内容",
+      },
+    ],
+  },
+  "t-text": {
+    attrs: [
+      {
+        name: "content",
+        description: "自定义 `content` 显示内容",
+      },
+    ],
+  },
+  "t-title": {
+    attrs: [
+      {
+        name: "content",
+        description: "自定义 `content` 显示内容",
+      },
+    ],
+  },
   // 输入
   "t-cascader": {
     attrs: [

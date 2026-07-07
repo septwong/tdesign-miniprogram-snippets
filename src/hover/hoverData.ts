@@ -28,6 +28,9 @@ export const hoverData = {
   "t-row": "打开 [TDesign Row](https://tdesign.tencent.com/miniprogram/components/col)",
   "t-col": "打开 [TDesign Col](https://tdesign.tencent.com/miniprogram/components/col)",
   "t-link": "打开 [TDesign Link](https://tdesign.tencent.com/miniprogram/components/link)",
+  "t-paragraph": "打开 [TDesign Typography](https://tdesign.tencent.com/miniprogram/components/typography)",
+  "t-text": "打开 [TDesign Typography](https://tdesign.tencent.com/miniprogram/components/typography)",
+  "t-title": "打开 [TDesign Typography](https://tdesign.tencent.com/miniprogram/components/typography)",
   // 导航
   "t-back-top": "打开 [TDesign BackTop](https://tdesign.tencent.com/miniprogram/components/back-top)",
   "t-drawer": "打开 [TDesign Drawer](https://tdesign.tencent.com/miniprogram/components/drawer)",

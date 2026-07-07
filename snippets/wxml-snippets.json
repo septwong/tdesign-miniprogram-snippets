@@ -206,7 +206,11 @@
   "TDesign ChatMarkdown Markdown内容": {
     "prefix": "t-chat-markdown",
     "body": [
-      "<t-chat-markdown content=\"{{markdownContent}}\" bind:click=\"handleLinkTap\" />"
+      "<t-chat-markdown",
+      "  content=\"{{markdownContent}}\"",
+      "  streaming=\"{{streaming}}\"",
+      "  bind:click=\"handleLinkTap\"",
+      "/>"
     ],
     "description": "TDesign ChatMarkdown 组件"
   },
@@ -355,6 +359,7 @@
       "  class=\"block\"",
       "  title=\"标题文字\"",
       "  left-arrow",
+      "  is-hidden-in-special-scene=\"{{false}}\"",
       "  bind:go-back=\"handleBack\"",
       "/>"
     ],
@@ -395,10 +400,63 @@
     "prefix": "t-tab-bar",
     "body": [
       "<t-tab-bar t-class=\"t-tab-bar\" value=\"{{value}}\" bindchange=\"onChange\" theme=\"tag\" split=\"{{false}}\">",
-      "  <t-tab-bar-item wx:for=\"{{list}}\" wx:key=\"index\" value=\"{{item.value}}\"> {{item.label}} </t-tab-bar-item>",
+      "  <t-tab-bar-item",
+      "    wx:for=\"{{list}}\"",
+      "    wx:key=\"index\"",
+      "    value=\"{{item.value}}\"",
+      "    url=\"{{item.url}}\"",
+      "    link-type=\"{{item.linkType || 'switchTab'}}\"",
+      "  >",
+      "    {{item.label}}",
+      "  </t-tab-bar-item>",
       "</t-tab-bar>"
     ],
     "description": "TDesign TabBar 组件"
+  },
+  "TDesign Typography 排版": {
+    "prefix": "t-typography",
+    "body": [
+      "<view class=\"typography-example\">",
+      "  <t-title level=\"h2\" content=\"{{title}}\" />",
+      "  <t-paragraph",
+      "    content=\"{{paragraph}}\"",
+      "    ellipsis=\"{{{ row: 2, expandable: true, collapsible: true }}}\"",
+      "  />",
+      "  <t-text theme=\"primary\" copyable content=\"{{copyText}}\" />",
+      "</view>"
+    ],
+    "description": "TDesign Typography 排版组件"
+  },
+  "TDesign TypographyText 文本": {
+    "prefix": "t-text",
+    "body": [
+      "<t-text",
+      "  content=\"{{content}}\"",
+      "  theme=\"primary\"",
+      "  copyable",
+      "/>"
+    ],
+    "description": "TDesign Typography Text 组件"
+  },
+  "TDesign TypographyParagraph 段落": {
+    "prefix": "t-paragraph",
+    "body": [
+      "<t-paragraph",
+      "  content=\"{{content}}\"",
+      "  ellipsis=\"{{{ row: 2, expandable: true, collapsible: true }}}\"",
+      "/>"
+    ],
+    "description": "TDesign Typography Paragraph 组件"
+  },
+  "TDesign TypographyTitle 标题": {
+    "prefix": "t-title",
+    "body": [
+      "<t-title",
+      "  level=\"h1\"",
+      "  content=\"{{title}}\"",
+      "/>"
+    ],
+    "description": "TDesign Typography Title 组件"
   },
   "TDesign Tabs 选项卡": {
     "prefix": "t-tabs",
@@ -433,6 +491,8 @@
       "  value=\"{{value}}\"",
       "  options=\"{{options}}\"",
       "  title=\"请选择地址\"",
+      "  filterable",
+      "  filter-placeholder=\"搜索省/市/区\"",
       "  bind:change=\"onChange\"",
       "  bind:pick=\"onPick\"",
       "/>"
@@ -514,6 +574,7 @@
       "  using-custom-navbar",
       "  scrollToFirstError=\"smooth\"",
       "  label-align=\"left\"",
+      "  content-align=\"left\"",
       "  bind:reset=\"onReset\"",
       "  bind:submit=\"onSubmit\"",
       ">",
@@ -819,6 +880,7 @@
     "body": [
       "<t-upload",
       "  mediaType=\"{{['video','image']}}\"",
+      "  theme=\"grid\"",
       "  max=\"{{1}}\"",
       "  files=\"{{fileList}}\"",
       "  bind:add=\"handleAdd\"",
@@ -833,6 +895,7 @@
     "body": [
       "<t-upload",
       "  media-type=\"{{['video','image']}}\"",
+      "  theme=\"list\"",
       "  max=\"{{3}}\"",
       "  files=\"{{originFiles}}\"",
       "  gridConfig=\"{{gridConfig}}\"",

@@ -184,6 +184,36 @@
     ],
     "description": "TDesign TabBar 组件"
   },
+  "TDesign Typography 排版": {
+    "prefix": "t-typography",
+    "body": [
+      "\"t-paragraph\": \"tdesign-miniprogram/paragraph/paragraph\",",
+      "\"t-text\": \"tdesign-miniprogram/text/text\",",
+      "\"t-title\": \"tdesign-miniprogram/title/title\""
+    ],
+    "description": "TDesign Typography 排版组件"
+  },
+  "TDesign TypographyParagraph 段落": {
+    "prefix": "t-paragraph",
+    "body": [
+      "\"t-paragraph\": \"tdesign-miniprogram/paragraph/paragraph\""
+    ],
+    "description": "TDesign Typography Paragraph 组件"
+  },
+  "TDesign TypographyText 文本": {
+    "prefix": "t-text",
+    "body": [
+      "\"t-text\": \"tdesign-miniprogram/text/text\""
+    ],
+    "description": "TDesign Typography Text 组件"
+  },
+  "TDesign TypographyTitle 标题": {
+    "prefix": "t-title",
+    "body": [
+      "\"t-title\": \"tdesign-miniprogram/title/title\""
+    ],
+    "description": "TDesign Typography Title 组件"
+  },
   "TDesign Tabs 选项卡": {
     "prefix": "t-tabs",
     "body": [

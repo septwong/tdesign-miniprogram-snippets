@@ -32,6 +32,26 @@ function findRootPath(path: string): string {
   }
 }
 
+/**
+ * 将 usingComponents 中的本地路径解析为组件入口文件。
+ *
+ * 小程序同时支持以下两种约定：
+ * - "/components/userinfo/userinfo" -> components/userinfo/userinfo.js
+ * - "/components/demo" -> components/demo/index.js
+ */
+function resolveLocalComponentPath(rootPath: string, compPath: string): string {
+  const relativePath = compPath.replace(/^[/\\]+/, "");
+  const basePath = path.join(rootPath, relativePath);
+  const candidates = compPath.endsWith("/")
+    ? [path.join(basePath, "index.js")]
+    : [
+        `${basePath}.js`,
+        path.join(basePath, "index.js"),
+      ];
+
+  return candidates.find((candidate) => fs.existsSync(candidate)) || candidates[0];
+}
+
 export class jumpCompDefinitionProvider implements vscode.DefinitionProvider {
   constructor(public config: Config) {}
 
@@ -90,22 +110,7 @@ export class jumpCompDefinitionProvider implements vscode.DefinitionProvider {
     }
     // 处理本地组件路径（以/开头或相对路径）
     else if (compPath.startsWith("/") || !compPath.includes("://")) {
-      let normalizedPath;
-      if (compPath.endsWith("/")) {
-        // 格式2: "/components/demo/" → "/components/demo/index.js"
-        normalizedPath = `${compPath}index.js`;
-      } else {
-        // 检查路径最后一段是否是 index
-        const lastSegment = path.basename(compPath);
-        if (lastSegment === "index") {
-          // 格式1: "/components/demo/index" → "/components/demo/index.js"
-          normalizedPath = `${compPath}.js`;
-        } else {
-          // 格式3: "/components/header" → "/components/header/index.js"
-          normalizedPath = `${compPath}/index.js`;
-        }
-      }
-      componentPath = path.join(rootPath, normalizedPath);
+      componentPath = resolveLocalComponentPath(rootPath, compPath);
     }
     // 其他情况下直接使用原路径
     else {

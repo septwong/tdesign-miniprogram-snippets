@@ -18,6 +18,15 @@
 - `js` 通用代码片段
 - `wxss` 通用代码片段 -->
 
+#### `1.1.11` 2026-09-10
+
+- 支持 TDesign `🌈 1.16.0` `2026-08-06` ~ `🌈 1.16.1` `2026-09-09` 版本
+- 新增 ChatRecord 语音输入组件片段与属性、事件、插槽、悬停补全
+- ChatSender 新增 `allow-speech` 属性和 `speech` 插槽补全
+- ChatMarkdown 的 `streaming` 配置新增 `completeSyntax` 类型说明
+- Table 新增全局空状态文案配置补全
+- Icon 支持 `send-1-filled`、`send-1`、`tablet-filled`、`tablet` 图标名称
+
 #### `1.1.10` 2026-07-30
 
 - **体验优化**：组件跳转功能支持第五种路径格式

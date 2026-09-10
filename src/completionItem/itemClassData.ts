@@ -2,7 +2,7 @@
  * @Author: Wong septwong@foxmail.com
  * @Date: 2024-12-27 14:19:58
  * @LastEditors: Wong septwong@foxmail.com
- * @LastEditTime: 2026-05-19 19:06:34
+ * @LastEditTime: 2026-09-10 12:00:00
  * @FilePath: /tdesign-miniprogram-snippets/src/completionItem/itemClassData.ts
  * @Description:
  */
@@ -12,6 +12,10 @@ export const CompletionClassData: CompletionClassObject = {
   // 高阶
   "t-chat": {
     // AI Chat 对话 - 对话列表
+    attrs: [],
+  },
+  "t-chat-record": {
+    // AI Chat 对话 - 语音输入
     attrs: [],
   },
   "t-chat-sender": {

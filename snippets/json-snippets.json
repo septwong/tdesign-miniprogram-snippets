@@ -18,6 +18,13 @@
     ],
     "description": "TDesign ChatList 组件"
   },
+  "TDesign ChatRecord 语音输入": {
+    "prefix": "t-chat-record",
+    "body": [
+      "\"t-chat-record\": \"tdesign-miniprogram/chat-record/chat-record\""
+    ],
+    "description": "TDesign ChatRecord 组件"
+  },
   "TDesign ChatSender 对话输入": {
     "prefix": "t-chat-sender",
     "body": [

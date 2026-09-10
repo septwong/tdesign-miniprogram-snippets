@@ -2,13 +2,14 @@
  * @Author: Wong septwong@foxmail.com
  * @Date: 2024-12-05 11:32:18
  * @LastEditors: Wong septwong@foxmail.com
- * @LastEditTime: 2026-05-19 19:14:34
+ * @LastEditTime: 2026-09-10 12:00:00
  * @FilePath: /tdesign-miniprogram-snippets/src/hover/hoverData.ts
  * @Description:
  */
 export const hoverData = {
   // 高阶
   "t-chat": "打开 [TDesign ChatList](https://tdesign.tencent.com/miniprogram-chat/components/chat-list)",
+  "t-chat-record": "打开 [TDesign ChatRecord](https://tdesign.tencent.com/miniprogram-chat/components/chat-record)",
   "t-chat-sender": "打开 [TDesign ChatSender](https://tdesign.tencent.com/miniprogram-chat/components/chat-sender)",
   "t-chat-message": "打开 [TDesign ChatMessage](https://tdesign.tencent.com/miniprogram-chat/components/chat-message)",
   "t-chat-actionbar":
@@ -91,7 +92,7 @@ export const hoverData = {
   "t-sticky": "打开 [TDesign Sticky](https://tdesign.tencent.com/miniprogram/components/sticky)",
   "t-swiper": "打开 [TDesign Swiper](https://tdesign.tencent.com/miniprogram/components/swiper)",
   "t-swiper-nav": "打开 [TDesign Swiper](https://tdesign.tencent.com/miniprogram/components/swiper)",
-  "t-table": "打开 [TDesign Tag](https://tdesign.tencent.com/miniprogram/components/table)",
+  "t-table": "打开 [TDesign Table](https://tdesign.tencent.com/miniprogram/components/table)",
   "t-tag": "打开 [TDesign Tag](https://tdesign.tencent.com/miniprogram/components/tag)",
   "t-check-tag": "打开 [TDesign Tag](https://tdesign.tencent.com/miniprogram/components/tag)",
   "t-watermark": "打开 [TDesign Watermark](https://tdesign.tencent.com/miniprogram/components/watermark)",

@@ -2,7 +2,7 @@
  * @Author: Wong septwong@foxmail.com
  * @Date: 2024-12-05 11:32:19
  * @LastEditors: Wong septwong@foxmail.com
- * @LastEditTime: 2026-07-07 17:24:15
+ * @LastEditTime: 2026-09-10 12:00:00
  * @FilePath: /tdesign-miniprogram-snippets/src/completionItem/itemData.ts
  * @Description:
  */
@@ -626,6 +626,53 @@ export const CompletionData: CompletionObject = {
       },
     ],
   },
+  "t-chat-record": {
+    // AI Chat 对话 - 语音输入
+    attrs: [
+      {
+        name: "style",
+        type: "Object",
+        default: "-",
+        description: "样式",
+        required: "N",
+      },
+      {
+        name: "custom-style",
+        type: "Object",
+        default: "-",
+        description: "样式，一般用于开启虚拟化组件节点场景",
+        required: "N",
+      },
+      {
+        name: "auto-send",
+        type: "Boolean",
+        default: "false",
+        description: "是否自动发送（预留扩展）",
+        required: "N",
+      },
+      {
+        name: "bottom-height",
+        type: "Number",
+        default: "0",
+        description: "底部高度，用于适配键盘弹出时的布局",
+        required: "N",
+      },
+      {
+        name: "duration",
+        type: "Number",
+        default: "60000",
+        description: "最大录音时长（ms）",
+        required: "N",
+      },
+      {
+        name: "lang",
+        type: "String",
+        default: "zh_CN",
+        description: "识别语言（WechatSI 插件参数）",
+        required: "N",
+      },
+    ],
+  },
   "t-chat-sender": {
     // AI Chat 对话 - 对话输入
     attrs: [
@@ -648,6 +695,13 @@ export const CompletionData: CompletionObject = {
         type: "Boolean",
         default: "false",
         description: "默认键盘弹起不会把页面顶起来",
+        required: "N",
+      },
+      {
+        name: "allow-speech",
+        type: "Boolean",
+        default: "false",
+        description: "`1.16.0`。是否允许语音输入；开启后显示语音切换按钮，语音输入 UI 通过 `speech` 插槽提供",
         required: "N",
       },
       {
@@ -937,7 +991,7 @@ export const CompletionData: CompletionObject = {
         type: "Object",
         default: "-",
         description:
-          "流式输出配置，控制尾部光标的显示与隐藏。尾部光标配置，`true` 使用默认光标 ▋，传对象可自定义光标字符。TS 类型：`TdChatMarkdownStreamingOptions` `interface TdChatMarkdownStreamingOptions { hasNextChunk?: boolean; tail?: boolean | { content?: string } }`。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/pro-components/chat/chat-markdown/type.ts)",
+          "流式输出配置。`hasNextChunk` 表示是否还有后续分片；`completeSyntax` 默认为 false，设为 true 时补全或隐藏流式末尾未闭合的 Markdown 语法；`tail` 控制尾部光标，true 使用默认光标 ▋，传对象可自定义光标字符。TS 类型：`TdChatMarkdownStreamingOptions` `interface TdChatMarkdownStreamingOptions { hasNextChunk?: boolean; completeSyntax?: boolean; tail?: boolean | { content?: string } }`。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/pro-components/chat/chat-markdown/type.ts)",
         required: "N",
       },
     ],
@@ -7191,7 +7245,7 @@ export const CompletionData: CompletionObject = {
         name: "empty",
         type: "String",
         default: "''",
-        description: "空表格呈现样式，支持全局配置 `GlobalConfigProvider`",
+        description: "`1.16.1`。空表格呈现样式，支持全局配置 `GlobalConfigProvider`",
         required: "N",
       },
       {

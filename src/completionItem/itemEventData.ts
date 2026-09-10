@@ -2,7 +2,7 @@
  * @Author: Wong septwong@foxmail.com
  * @Date: 2024-12-27 14:17:21
  * @LastEditors: Wong septwong@foxmail.com
- * @LastEditTime: 2026-05-19 19:14:47
+ * @LastEditTime: 2026-09-10 12:00:00
  * @FilePath: /tdesign-miniprogram-snippets/src/completionItem/itemEventData.ts
  * @Description:
  */
@@ -17,6 +17,26 @@ export const CompletionEventData: CompletionEventObject = {
         name: "scroll",
         params: "`(detail: {scrollLeft, scrollTop, scrollHeight, scrollWidth, deltaX, deltaY})`",
         description: "滚动事件的回调",
+      },
+    ],
+  },
+  "t-chat-record": {
+    // AI Chat 对话 - 语音输入
+    attrs: [
+      {
+        name: "cancel",
+        params: "\\-",
+        description: "取消录音时触发",
+      },
+      {
+        name: "error",
+        params: "`(err: any)`",
+        description: "录音识别错误时触发",
+      },
+      {
+        name: "recognize",
+        params: "`(detail: { voicePath: string, voiceText: string, duration: number })`",
+        description: "语音识别完成时触发",
       },
     ],
   },

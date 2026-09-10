@@ -2,13 +2,50 @@
  * @Author: Wong septwong@foxmail.com
  * @Date: 2024-12-27 14:17:21
  * @LastEditors: Wong septwong@foxmail.com
- * @LastEditTime: 2026-05-19 19:16:21
+ * @LastEditTime: 2026-09-10 12:00:00
  * @FilePath: /tdesign-miniprogram-snippets/src/completionItem/itemSlotData.ts
  * @Description:
  */
 import { type CompletionSlotObject } from "./types";
 
 export const CompletionSlotData: CompletionSlotObject = {
+  // 高阶
+  "t-chat-record": {
+    attrs: [
+      {
+        name: "speech-input",
+        description: "语音输入按钮插槽，自定义语音输入按钮区域内容",
+      },
+      {
+        name: "speech-no-auth",
+        description: "语音授权按钮插槽，自定义语音授权按钮区域内容",
+      },
+    ],
+  },
+  "t-chat-sender": {
+    attrs: [
+      {
+        name: "footer-prefix",
+        description: "输入框底部左侧插槽，自定义输入框底部区域内容",
+      },
+      {
+        name: "header",
+        description: "输入框顶部插槽，自定义输入框顶部区域内容",
+      },
+      {
+        name: "input-prefix",
+        description: "输入框左侧插槽，自定义输入框左侧区域内容",
+      },
+      {
+        name: "speech",
+        description: "语音输入区域插槽，配合 `allow-speech` 使用",
+      },
+      {
+        name: "suffix",
+        description: "输入框底部操作插槽，自定义输入框底部操作区域内容",
+      },
+    ],
+  },
   // 基础
   "t-button": {
     attrs: [

@@ -3230,6 +3230,13 @@ export const CompletionData: CompletionObject = {
         required: "N",
       },
       {
+        name: "direction",
+        type: "String",
+        default: "vertical",
+        description: "`1.17.0`。复选框按钮排列方式。可选项：vertical/horizontal",
+        required: "N",
+      },
+      {
         name: "disabled",
         type: "Boolean",
         default: "undefined",
@@ -4430,6 +4437,13 @@ export const CompletionData: CompletionObject = {
         required: "N",
       },
       {
+        name: "direction",
+        type: "String",
+        default: "vertical",
+        description: "`1.17.0`。单选框按钮排列方式。可选项：vertical/horizontal",
+        required: "N",
+      },
+      {
         name: "disabled",
         type: "Boolean",
         default: "undefined",
@@ -5541,9 +5555,9 @@ export const CompletionData: CompletionObject = {
       },
       {
         name: "remove-btn",
-        type: "Boolean",
+        type: "String / Boolean / Object",
         default: "true",
-        description: "移除按钮",
+        description: "`1.17.0`。移除按钮。false 时不显示；字符串表示图标名称；对象透传至 Icon 组件",
         required: "N",
       },
       {

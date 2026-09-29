@@ -532,7 +532,7 @@
   "TDesign Checkbox-group 多选框": {
     "prefix": "t-checkbox-group",
     "body": [
-      "<t-checkbox-group value=\"{{current}}\" bind:change=\"handleGroupChange\" options=\"{{options}}\" />"
+      "<t-checkbox-group value=\"{{current}}\" direction=\"${1|vertical,horizontal|}\" bind:change=\"handleGroupChange\" options=\"{{options}}\" />"
     ],
     "description": "TDesign Checkbox 组件"
   },
@@ -838,7 +838,7 @@
   "TDesign Radio-group 单选框": {
     "prefix": "t-radio-group",
     "body": [
-      "<t-radio-group bind:change=\"onChange\" allow-uncheck value=\"{{current}}\" options=\"{{options}}\" />"
+      "<t-radio-group bind:change=\"onChange\" direction=\"${1|vertical,horizontal|}\" allow-uncheck value=\"{{current}}\" options=\"{{options}}\" />"
     ],
     "description": "TDesign Radio 组件"
   },
@@ -906,6 +906,7 @@
       "  theme=\"grid\"",
       "  max=\"{{1}}\"",
       "  files=\"{{fileList}}\"",
+      "  remove-btn=\"{{removeBtn}}\"",
       "  bind:add=\"handleAdd\"",
       "  bind:remove=\"handleRemove\"",
       ">",

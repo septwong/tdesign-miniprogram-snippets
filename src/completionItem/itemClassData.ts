@@ -287,6 +287,22 @@ export const CompletionClassData: CompletionClassObject = {
       },
     ],
   },
+  "t-table": {
+    attrs: [
+      {
+        className: "t-class",
+        description: "根节点样式类",
+      },
+      {
+        className: "t-class-footer",
+        description: "`1.17.0`。表尾总结行样式类",
+      },
+      {
+        className: "t-class-header",
+        description: "`1.17.0`。表头行样式类",
+      },
+    ],
+  },
   // 反馈
   "t-action-sheet": {
     attrs: [

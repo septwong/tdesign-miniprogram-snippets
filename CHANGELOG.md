@@ -18,6 +18,13 @@
 - `js` 通用代码片段
 - `wxss` 通用代码片段 -->
 
+#### `1.1.12` 2026-09-29
+
+- 支持 TDesign `🌈 1.17.0` `2026-09-23` 版本
+- CheckboxGroup、RadioGroup 新增 `direction` 属性补全与片段示例
+- Table 新增 `t-class-header`、`t-class-footer` 外部样式类补全
+- Upload 的 `remove-btn` 支持字符串图标名和 Icon 属性对象
+
 #### `1.1.11` 2026-09-10
 
 - 支持 TDesign `🌈 1.16.0` `2026-08-06` ~ `🌈 1.16.1` `2026-09-09` 版本

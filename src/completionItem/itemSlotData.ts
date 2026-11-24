@@ -47,6 +47,16 @@ export const CompletionSlotData: CompletionSlotObject = {
     ],
   },
   // 基础
+  "t-comment": {
+    attrs: [
+      { name: "actions", description: "自定义 `actions` 显示内容" },
+      { name: "author", description: "自定义 `author` 显示内容" },
+      { name: "avatar", description: "自定义 `avatar` 显示内容" },
+      { name: "content", description: "自定义 `content` 显示内容" },
+      { name: "datetime", description: "自定义 `datetime` 显示内容" },
+      { name: "reply", description: "自定义 `reply` 显示内容" },
+    ],
+  },
   "t-button": {
     attrs: [
       {

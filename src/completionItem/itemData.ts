@@ -2,7 +2,7 @@
  * @Author: Wong septwong@foxmail.com
  * @Date: 2024-12-05 11:32:19
  * @LastEditors: Wong septwong@foxmail.com
- * @LastEditTime: 2026-09-10 12:00:00
+ * @LastEditTime: 2026-11-24 11:07:54
  * @FilePath: /tdesign-miniprogram-snippets/src/completionItem/itemData.ts
  * @Description:
  */
@@ -1181,6 +1181,76 @@ export const CompletionData: CompletionObject = {
     ],
   },
   // 基础
+  "t-comment": {
+    attrs: [
+      {
+        name: "style",
+        type: "Object",
+        default: "-",
+        description: "样式",
+        required: "N",
+      },
+      {
+        name: "custom-style",
+        type: "Object",
+        default: "-",
+        description: "样式，一般用于开启虚拟化组件节点场景",
+        required: "N",
+      },
+      {
+        name: "actions",
+        type: "Array",
+        default: "-",
+        description:
+          "操作。TS 类型：`Array<CommentActionItem> type ActionPlacement = 'start' | 'end' interface CommentActionItem { key: string; content?: string; icon?: string | object; placement?: ActionPlacement; disabled?: boolean}`。详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/comment/type.ts)",
+        required: "N",
+      },
+      {
+        name: "author",
+        type: "String",
+        default: "-",
+        description: "作者",
+        required: "N",
+      },
+      {
+        name: "avatar",
+        type: "String / Object",
+        default: "-",
+        description:
+          "头像。详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/comment/type.ts)",
+        required: "N",
+      },
+      {
+        name: "content",
+        type: "String",
+        default: "-",
+        description: "内容",
+        required: "N",
+      },
+      {
+        name: "datetime",
+        type: "String",
+        default: "-",
+        description: "时间",
+        required: "N",
+      },
+      {
+        name: "folds",
+        type: "Object",
+        default: "-",
+        description:
+          "折叠/展开配置项。TS 类型：`CommentFold type CommentFoldState = 'collapsed' | 'partial' | 'expanded' interface CommentFold { state: CommentFoldState; total?: number; step?: number; content?: Partial<Record<CommentFoldState, string | [string, string]>>}`。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/comment/type.ts)",
+        required: "N",
+      },
+      {
+        name: "reply",
+        type: "String",
+        default: "-",
+        description: "回复",
+        required: "N",
+      },
+    ],
+  },
   "t-button": {
     attrs: [
       {
@@ -6599,6 +6669,13 @@ export const CompletionData: CompletionObject = {
         required: "N",
       },
       {
+        name: "loop",
+        type: "Boolean",
+        default: "true",
+        description: "是否开启循环滚动",
+        required: "N",
+      },
+      {
         name: "show-index",
         type: "Boolean",
         default: "false",
@@ -7960,11 +8037,10 @@ export const CompletionData: CompletionObject = {
         required: "N",
       },
       {
-        name: "footer",
-        type: "Slot",
-        default: "-",
-        description:
-          "底部。[通用类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/common/common.ts)",
+        name: "keep-label-active",
+        type: "Boolean",
+        default: "false",
+        description: "`1.18.0`。标题是否保持高亮（含菜单收起态），仅多选场景生效",
         required: "N",
       },
       {
@@ -7994,7 +8070,7 @@ export const CompletionData: CompletionObject = {
         type: "Array",
         default: "[]",
         description:
-          "选项数据。TS 类型：`Array<DropdownOption>` `interface DropdownOption { label: string; disabled: boolean; value: DropdownValue; }`。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/dropdown-item/type.ts)",
+          "选项数据。TS 类型：`Array<DropdownOption>` `interface DropdownOption { label: string; disabled?: boolean; value: DropdownValue; }`。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/dropdown-item/type.ts)",
         required: "N",
       },
       {

@@ -2,7 +2,7 @@
  * @Author: Wong septwong@foxmail.com
  * @Date: 2024-12-31 10:19:00
  * @LastEditors: Wong septwong@foxmail.com
- * @LastEditTime: 2026-09-10 12:00:00
+ * @LastEditTime: 2026-11-24 11:03:57
  * @FilePath: /tdesign-miniprogram-snippets/src/completionItem/itemCssData.ts
  * @Description:
  */
@@ -51,6 +51,35 @@ export const CompletionCssData: CompletionCssObject = {
     attrs: [],
   },
   // 基础
+  "t-comment": {
+    attrs: [
+      {
+        name: "--td-comment-inner-padding",
+        defaultValue: "@spacer-1 @spacer-2 calc(@spacer / 2) @spacer-2",
+        description: "评论区内边距",
+      },
+      {
+        name: "--td-comment-content-color",
+        defaultValue: "@text-color-primary",
+        description: "评论内容颜色",
+      },
+      {
+        name: "--td-comment-author-color",
+        defaultValue: "@text-color-placeholder",
+        description: "作者名称颜色",
+      },
+      {
+        name: "--td-comment-datetime-color",
+        defaultValue: "@text-color-disabled",
+        description: "时间颜色",
+      },
+      {
+        name: "--td-comment-bottom-margin-top",
+        defaultValue: "calc(@spacer / 2)",
+        description: "底部操作区上边距",
+      },
+    ],
+  },
   "t-button": {
     attrs: [
       {

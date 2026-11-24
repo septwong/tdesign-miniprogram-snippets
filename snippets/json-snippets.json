@@ -81,6 +81,13 @@
     ],
     "description": "TDesign ChatContent 组件"
   },
+  "TDesign Comment 评论": {
+    "prefix": "t-comment",
+    "body": [
+      "\"t-comment\": \"tdesign-miniprogram/comment/comment\""
+    ],
+    "description": "TDesign Comment 组件"
+  },
   "TDesign Button 按钮": {
     "prefix": "t-button",
     "body": [

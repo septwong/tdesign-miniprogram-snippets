@@ -22,6 +22,7 @@ export const hoverData = {
   "t-attachments": "打开 [TDesign Attachments](https://tdesign.tencent.com/miniprogram-chat/components/attachments)",
   "t-chat-content": "打开 [TDesign ChatContent](https://tdesign.tencent.com/miniprogram-chat/components/chat-content)",
   // 基础
+  "t-comment": "打开 [TDesign Comment](https://tdesign.tencent.com/miniprogram/components/comment)",
   "t-button": "打开 [TDesign Button](https://tdesign.tencent.com/miniprogram/components/button)",
   "t-divider": "打开 [TDesign Divider](https://tdesign.tencent.com/miniprogram/components/divider)",
   "t-fab": "打开 [TDesign Fab](https://tdesign.tencent.com/miniprogram/components/fab)",

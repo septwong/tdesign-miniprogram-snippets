@@ -271,6 +271,23 @@
     ],
     "description": "TDesign ChatContent 组件"
   },
+  "TDesign Comment 评论": {
+    "prefix": "t-comment",
+    "body": [
+      "<t-comment",
+      "  avatar=\"{{avatar}}\"",
+      "  author=\"{{author}}\"",
+      "  datetime=\"{{datetime}}\"",
+      "  content=\"{{content}}\"",
+      "  actions=\"{{actions}}\"",
+      "  folds=\"{{folds}}\"",
+      "  reply=\"{{reply}}\"",
+      "  bind:actions=\"handleActions\"",
+      "  bind:folds=\"handleFolds\"",
+      "/>"
+    ],
+    "description": "TDesign Comment 组件"
+  },
   "TDesign Button 按钮": {
     "prefix": "t-button",
     "body": [
@@ -1089,6 +1106,7 @@
       "  deleteBtn=\"{{deleteBtn}}\"",
       "  closeBtn=\"{{closeBtn}}\"",
       "  showIndex=\"{{showIndex}}\"",
+      "  loop=\"{{loop}}\"",
       "  visible=\"{{visible}}\"",
       "  images=\"{{images}}\"",
       "  bind:change=\"onChange\"",

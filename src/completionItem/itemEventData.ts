@@ -2,7 +2,7 @@
  * @Author: Wong septwong@foxmail.com
  * @Date: 2024-12-27 14:17:21
  * @LastEditors: Wong septwong@foxmail.com
- * @LastEditTime: 2026-09-10 12:00:00
+ * @LastEditTime: 2026-11-24 11:10:23
  * @FilePath: /tdesign-miniprogram-snippets/src/completionItem/itemEventData.ts
  * @Description:
  */
@@ -170,6 +170,20 @@ export const CompletionEventData: CompletionEventObject = {
     attrs: [],
   },
   // 基础
+  "t-comment": {
+    attrs: [
+      {
+        name: "actions",
+        params: "`(detail: { action: CommentActionItem;})`",
+        description: "点击任一操作项（如回复/点赞/不喜欢）时触发并返回当前操作项",
+      },
+      {
+        name: "folds",
+        params: "`(detail: { fold: CommentFold;})`",
+        description: "用户点击“展开回复/收起”时触发，并返回点击后的 fold 配置",
+      },
+    ],
+  },
   "t-button": {
     attrs: [
       {

@@ -2,7 +2,7 @@
  * @Author: Wong septwong@foxmail.com
  * @Date: 2024-12-27 14:17:21
  * @LastEditors: Wong septwong@foxmail.com
- * @LastEditTime: 2026-09-10 12:00:00
+ * @LastEditTime: 2026-12-11 10:31:02
  * @FilePath: /tdesign-miniprogram-snippets/src/completionItem/itemSlotData.ts
  * @Description:
  */
@@ -208,6 +208,9 @@ export const CompletionSlotData: CompletionSlotObject = {
         description: "自定义状态渲染器",
       },
     ],
+  },
+  "t-dropdown-item": {
+    attrs: [{ name: "footer", description: "底部" }],
   },
   "t-table": {
     attrs: [

@@ -2,7 +2,7 @@
  * @Author: Wong septwong@foxmail.com
  * @Date: 2024-12-27 14:17:21
  * @LastEditors: Wong septwong@foxmail.com
- * @LastEditTime: 2026-11-24 11:10:23
+ * @LastEditTime: 2026-12-11 10:29:38
  * @FilePath: /tdesign-miniprogram-snippets/src/completionItem/itemEventData.ts
  * @Description:
  */
@@ -181,6 +181,11 @@ export const CompletionEventData: CompletionEventObject = {
         name: "folds",
         params: "`(detail: { fold: CommentFold;})`",
         description: "用户点击“展开回复/收起”时触发，并返回点击后的 fold 配置",
+      },
+      {
+        name: "long-press",
+        params: "\\-",
+        description: "`1.18.1`。长按整个评论时触发",
       },
     ],
   },

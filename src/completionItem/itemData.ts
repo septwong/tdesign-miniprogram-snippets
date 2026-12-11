@@ -2,7 +2,7 @@
  * @Author: Wong septwong@foxmail.com
  * @Date: 2024-12-05 11:32:19
  * @LastEditors: Wong septwong@foxmail.com
- * @LastEditTime: 2026-11-24 11:07:54
+ * @LastEditTime: 2026-12-11 10:40:59
  * @FilePath: /tdesign-miniprogram-snippets/src/completionItem/itemData.ts
  * @Description:
  */
@@ -1202,7 +1202,7 @@ export const CompletionData: CompletionObject = {
         type: "Array",
         default: "-",
         description:
-          "操作。TS 类型：`Array<CommentActionItem> type ActionPlacement = 'start' | 'end' interface CommentActionItem { key: string; content?: string; icon?: string | object; placement?: ActionPlacement; disabled?: boolean}`。详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/comment/type.ts)",
+          "操作。TS 类型：`Array<CommentActionItem> type ActionPlacement = 'start' | 'end' interface CommentActionItem { key: string; content?: string; icon?: string | object; placement?: ActionPlacement; disabled?: boolean}`。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/comment/type.ts)",
         required: "N",
       },
       {
@@ -1217,7 +1217,7 @@ export const CompletionData: CompletionObject = {
         type: "String / Object",
         default: "-",
         description:
-          "头像。详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/comment/type.ts)",
+          "头像。[详细类型定义](https://github.com/Tencent/tdesign-miniprogram/blob/develop/packages/components/comment/type.ts)",
         required: "N",
       },
       {
@@ -3662,7 +3662,7 @@ export const CompletionData: CompletionObject = {
         name: "content-align",
         type: "String",
         default: "left",
-        description: "表单内容对齐方式：左对齐、右对齐。可选项：left/right",
+        description: "表单内容对齐方式。可选项：left/center/right（center 自 `1.18.1` 起支持）",
         required: "N",
       },
       {
@@ -3770,6 +3770,14 @@ export const CompletionData: CompletionObject = {
         type: "Boolean",
         default: "false",
         description: "是否显示右侧箭头",
+        required: "N",
+      },
+      {
+        name: "content-align",
+        type: "String",
+        default: "-",
+        description:
+          "表单内容对齐方式：左对齐、居中对齐及右对齐，优先级高于 Form.contentAlign。可选项：left/center/right",
         required: "N",
       },
       {
@@ -8728,6 +8736,13 @@ export const CompletionData: CompletionObject = {
         required: "N",
       },
       {
+        name: "max-width",
+        type: "String / Number",
+        default: "-",
+        description: "弹出层最大宽度，仅顶部和底部弹出场景有效。",
+        required: "N",
+      },
+      {
         name: "overlay-props",
         type: "Object",
         default: "{}",
@@ -8780,15 +8795,8 @@ export const CompletionData: CompletionObject = {
       {
         name: "z-index",
         type: "Number",
-        default: "11500",
+        default: "-",
         description: "组件层级，Web 侧样式默认为 5500，移动端样式默认为 1500，小程序样式默认为11500",
-        required: "N",
-      },
-      {
-        name: "z-index",
-        type: "Number",
-        default: "11000",
-        description: "遮罩层级",
         required: "N",
       },
     ],
@@ -8940,6 +8948,13 @@ export const CompletionData: CompletionObject = {
         type: "Boolean",
         default: "-",
         description: "是否禁用滑动",
+        required: "N",
+      },
+      {
+        name: "full-swipe",
+        type: "Boolean",
+        default: "false",
+        description: "`1.18.1`。是否在滑动到底时自动执行操作",
         required: "N",
       },
       {
